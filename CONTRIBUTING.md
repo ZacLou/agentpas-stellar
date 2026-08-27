@@ -50,9 +50,9 @@ Start with `difficulty: beginner` if you're new to the project. Filter by area t
 
 ## Setting Up Your Environment
 
-> Full setup instructions will be added as the core packages are built. Check back soon.
+See the **[Development Setup Guide](docs/development-setup.md)** for step-by-step instructions to get a working environment in under 10 minutes.
 
-**Prerequisites (expected):**
+**Prerequisites:**
 - Node.js 20+
 - pnpm
 - Rust (for Soroban contracts)
