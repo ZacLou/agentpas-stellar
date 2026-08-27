@@ -4,13 +4,21 @@
   "private": true,
   "description": "AgentPas - Lightweight x402 micropayment middleware for MCP servers on Stellar USDC",
   "scripts": {
-    "lint": "echo 'lint: coming in issue #2'",
-    "format": "echo 'format: coming in issue #2'",
-    "build": "pnpm -r build"
+    "lint": "eslint packages/*/src --ext .ts,.tsx",
+    "format": "prettier --write \"packages/*/src/**/*.ts\"",
+    "build": "pnpm -r build",
+    "format:check": "prettier --check \"packages/*/src/**/*.ts\"",
+    "typecheck": "pnpm -r typecheck"
   },
   "engines": {
     "node": ">=20",
     "pnpm": ">=9"
   },
-  "packageManager": "pnpm@9.15.4"
+  "packageManager": "pnpm@9.15.4",
+  "devDependencies": {
+    "typescript": "^5.7",
+    "typescript-eslint": "^8.18",
+    "eslint": "^9.17",
+    "prettier": "^3.4"
+  }
 }
