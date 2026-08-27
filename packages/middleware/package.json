@@ -1,0 +1,13 @@
+{
+  "name": "@agentpas/middleware",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AgentPas x402 micropayment middleware for MCP servers",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "echo 'coming in #2'",
+    "typecheck": "tsc --noEmit"
+  }
+}

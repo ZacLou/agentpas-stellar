@@ -1,0 +1,10 @@
+{
+  "name": "@agentpas/contracts",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AgentPas Soroban smart contracts for on-chain payment verification",
+  "scripts": {
+    "build": "echo 'build: coming soon'",
+    "test": "echo 'test: coming soon'"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "agentpas",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AgentPas - Lightweight x402 micropayment middleware for MCP servers on Stellar USDC",
+  "scripts": {
+    "lint": "echo 'lint: coming in issue #2'",
+    "format": "echo 'format: coming in issue #2'",
+    "build": "pnpm -r build"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "packageManager": "pnpm@9.15.4"
+}
